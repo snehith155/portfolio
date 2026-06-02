@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Snehith Reddy Banala | Network &amp; Cloud Infrastructure Professional</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "inverse-surface": "#dae2fd",
+            "inverse-primary": "#494bd6",
+            "on-error": "#690005",
+            "tertiary": "#ffafd3",
+            "secondary": "#4cd7f6",
+            "primary-fixed": "#e1e0ff",
+            "secondary-fixed-dim": "#4cd7f6",
+            "inverse-on-surface": "#283044",
+            "on-primary": "#1000a9",
+            "tertiary-fixed": "#ffd8e7",
+            "surface-dim": "#0b1326",
+            "on-error-container": "#ffdad6",
+            "error": "#ffb4ab",
+            "error-container": "#93000a",
+            "surface-container-high": "#222a3d",
+            "background": "#0b1326",
+            "on-tertiary": "#620040",
+            "on-background": "#dae2fd",
+            "primary-container": "#8083ff",
+            "surface-container": "#171f33",
+            "tertiary-fixed-dim": "#ffafd3",
+            "on-tertiary-fixed-variant": "#85145a",
+            "surface-variant": "#2d3449",
+            "surface-container-low": "#131b2e",
+            "tertiary-container": "#e364a7",
+            "on-secondary-fixed-variant": "#004e5c",
+            "on-tertiary-fixed": "#3d0026",
+            "on-primary-container": "#0d0096",
+            "surface-bright": "#31394d",
+            "surface": "#0b1326",
+            "surface-tint": "#c0c1ff",
+            "primary": "#c0c1ff",
+            "outline-variant": "#464554",
+            "secondary-fixed": "#acedff",
+            "on-primary-fixed": "#07006c",
+            "secondary-container": "#03b5d3",
+            "on-secondary": "#003640",
+            "primary-fixed-dim": "#c0c1ff",
+            "outline": "#908fa0",
+            "on-tertiary-container": "#560038",
+            "on-secondary-fixed": "#001f26",
+            "on-primary-fixed-variant": "#2f2ebe",
+            "on-surface-variant": "#c7c4d7",
+            "on-surface": "#dae2fd",
+            "surface-container-lowest": "#060e20",
+            "surface-container-highest": "#2d3449",
+            "on-secondary-container": "#00424e"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "stack-md": "24px",
+            "stack-lg": "48px",
+            "base-unit": "8px",
+            "stack-sm": "12px",
+            "section-gap": "120px",
+            "gutter": "24px",
+            "container-max": "1200px"
+          },
+          "fontFamily": {
+            "headline-lg": ["Inter"],
+            "display-xl-mobile": ["Inter"],
+            "display-xl": ["Inter"],
+            "headline-md": ["Inter"],
+            "label-code": ["JetBrains Mono"],
+            "body-md": ["Inter"],
+            "body-lg": ["Inter"]
+          },
+          "fontSize": {
+            "headline-lg": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+            "display-xl-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+            "display-xl": ["72px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "800"}],
+            "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+            "label-code": ["14px", {"lineHeight": "1.5", "letterSpacing": "0.02em", "fontWeight": "500"}],
+            "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+            "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      background-color: #0b1326;
+      color: #dae2fd;
+      scroll-behavior: smooth;
+    }
+    .glass-card {
+      background: rgba(30, 41, 59, 0.5);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      transition: all 0.3s ease-in-out;
+    }
+    .glass-card:hover {
+      border: 1px solid rgba(192, 193, 255, 0.2);
+      box-shadow: inset 0 0 20px rgba(192, 193, 255, 0.05);
+    }
+    .nebula-bg {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+      overflow: hidden;
+    }
+    .nebula-blur {
+      position: absolute;
+      width: 400px;
+      height: 400px;
+      filter: blur(120px);
+      border-radius: 9999px;
+      opacity: 0.15;
+    }
+    .active-nav-link {
+      color: #4cd7f6;
+      border-bottom: 2px solid #4cd7f6;
+    }
+    .skill-gradient {
+      background: linear-gradient(90deg, #4cd7f6 0%, #8083ff 100%);
+    }
+    .timeline-line {
+      background: repeating-linear-gradient(to bottom, #4cd7f6 0, #4cd7f6 4px, transparent 4px, transparent 8px);
+    }
+  </style>
+</head>
+<body class="font-body-md text-body-md overflow-x-hidden">
+<!-- Background Atmos -->
+<div class="nebula-bg">
+<div class="nebula-blur bg-primary top-[-10%] right-[-10%] animate-pulse"></div>
+<div class="nebula-blur bg-secondary bottom-[10%] left-[-10%]"></div>
+</div>
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/50 backdrop-blur-xl border-b border-outline-variant/10 shadow-[0_0_20px_rgba(192,193,255,0.1)] transition-all duration-300 ease-in-out">
+<div class="flex justify-between items-center px-gutter max-w-container-max mx-auto h-20">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-headline-md">terminal</span>
+<span class="font-headline-lg text-headline-lg tracking-tighter text-secondary dark:text-secondary-fixed">Snehith Reddy Banala</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-label-code text-label-code text-secondary dark:text-secondary-fixed border-b-2 border-secondary transition-colors" href="#home">Home</a>
+<a class="font-label-code text-label-code text-on-surface-variant hover:text-primary transition-colors" href="#about">About</a>
+<a class="font-label-code text-label-code text-on-surface-variant hover:text-primary transition-colors" href="#skills">Skills</a>
+<a class="font-label-code text-label-code text-on-surface-variant hover:text-primary transition-colors" href="#experience">Experience</a>
+<a class="font-label-code text-label-code text-on-surface-variant hover:text-primary transition-colors" href="#projects">Projects</a>
+<a class="font-label-code text-label-code text-on-surface-variant hover:text-primary transition-colors" href="#contact">Contact</a>
+</nav>
+<a class="px-6 py-2 bg-primary text-on-primary rounded-full font-label-code text-label-code hover:scale-105 transition-transform" href="#">Resume</a>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="min-h-screen flex items-center px-gutter py-section-gap max-w-container-max mx-auto" id="home">
+<div class="grid md:grid-cols-2 gap-16 items-center">
+<div class="order-2 md:order-1">
+<h2 class="font-display-xl-mobile md:font-display-xl text-display-xl-mobile md:text-display-xl mb-stack-md leading-tight">
+            Engineering <span class="text-secondary">Robust</span> Networks.
+          </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-stack-lg max-w-lg">
+            Networking professional with experience in LAN/WAN, cloud infrastructure, and network troubleshooting. Currently pursuing MS in CS at Auburn University.
+          </p>
+<div class="flex flex-wrap gap-stack-md">
+<button class="px-8 py-4 bg-primary text-on-primary rounded-full font-headline-md text-headline-md flex items-center gap-2 hover:bg-primary-container transition-colors shadow-lg">
+<span class="material-symbols-outlined">download</span> Download Resume
+            </button>
+<button class="px-8 py-4 border border-outline-variant/30 bg-surface-variant/20 backdrop-blur-md rounded-full font-headline-md text-headline-md hover:bg-surface-variant/40 transition-colors">
+              Contact Me
+            </button>
+</div>
+</div>
+<div class="order-1 md:order-2 flex justify-center">
+<div class="relative group">
+<div class="absolute -inset-4 bg-gradient-to-tr from-primary to-secondary rounded-full opacity-20 blur-2xl group-hover:opacity-40 transition-opacity"></div>
+<img alt="Snehith Reddy Banala" class="relative w-64 h-64 md:w-96 md:h-96 object-cover rounded-full border-4 border-surface shadow-2xl transition-transform group-hover:scale-[1.02]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDs8P--VUtlpxItXQDIvI9cqhG_AUiTbrsN8G0NdIfu76skro580IMoQjdHFUONNLITGmUybPvsO9Wb4qmypzkScmCvsnCvO4bwJnw9y-AtXUiaZcRzGZSHcCH8cbaWWHsSu9bs5emNjkbnlmWvOk0rgc70f-2dMOJKJLMKM9r9MF8DGiiZkS1N5aRZA-83TQ2xaM33c0dnGiQ6GHbzyTo5excgx043AFVDaK84cK6eitKoT2b05xOwfw2Vqqy_ytPR6csQnxYK1Ag"/>
+</div>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="px-gutter py-section-gap max-w-container-max mx-auto" id="about">
+<div class="grid md:grid-cols-12 gap-12">
+<div class="md:col-span-4">
+<h2 class="font-headline-lg text-headline-lg text-primary sticky top-24">About &amp; <br/>Education</h2>
+</div>
+<div class="md:col-span-8 flex flex-col gap-12">
+<div class="glass-card p-8 rounded-xl">
+<p class="font-body-lg text-body-lg text-on-surface leading-relaxed">
+              Highly motivated computer science graduate student with a solid background in network administration and technical support. Proficient in managing complex networking environments, optimizing performance, and resolving critical network issues. Committed to delivering exceptional results in fast-paced IT settings.
+            </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-md">
+<div class="glass-card p-6 rounded-xl flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-secondary text-headline-md mb-2">school</span>
+<h3 class="font-headline-md text-headline-md mb-1">MS in Computer Science</h3>
+<p class="text-on-surface-variant font-label-code">Auburn University at Montgomery</p>
+</div>
+<div class="mt-4 flex justify-between items-end border-t border-outline-variant/10 pt-4">
+<span class="text-secondary font-bold">GPA 3.5</span>
+<span class="text-on-surface-variant text-sm italic">Expected May 2025</span>
+</div>
+</div>
+<div class="glass-card p-6 rounded-xl flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-secondary text-headline-md mb-2">military_tech</span>
+<h3 class="font-headline-md text-headline-md mb-1">B.Tech</h3>
+<p class="text-on-surface-variant font-label-code">Institute of Aeronautical Engineering</p>
+</div>
+<div class="mt-4 flex justify-between items-end border-t border-outline-variant/10 pt-4">
+<span class="text-secondary font-bold">Engineering</span>
+<span class="text-on-surface-variant text-sm italic">August 2022</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills Section -->
+<section class="bg-surface-container-lowest/50 py-section-gap px-gutter" id="skills">
+<div class="max-w-container-max mx-auto">
+<div class="mb-16 text-center">
+<h2 class="font-headline-lg text-headline-lg mb-4">Technical Proficiency</h2>
+<div class="w-24 h-1 skill-gradient mx-auto rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Networking -->
+<div class="glass-card p-8 rounded-xl">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary">hub</span>
+<h3 class="font-headline-md text-headline-md">Networking</h3>
+</div>
+<ul class="space-y-3 font-label-code text-on-surface-variant">
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>TCP/IP &amp; DNS</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>OSPF &amp; BGP</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>VLANs &amp; VPN</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>Firewalls</li>
+</ul>
+</div>
+<!-- Cloud -->
+<div class="glass-card p-8 rounded-xl">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary">cloud</span>
+<h3 class="font-headline-md text-headline-md">Cloud</h3>
+</div>
+<ul class="space-y-3 font-label-code text-on-surface-variant">
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>AWS VPC</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>EC2 &amp; S3</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>IAM Policies</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>CloudFront</li>
+</ul>
+</div>
+<!-- Tools -->
+<div class="glass-card p-8 rounded-xl">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary">construction</span>
+<h3 class="font-headline-md text-headline-md">Tools</h3>
+</div>
+<ul class="space-y-3 font-label-code text-on-surface-variant">
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>Wireshark</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>GNS3</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>Cisco Packet Tracer</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>SolarWinds</li>
+</ul>
+</div>
+<!-- Scripting -->
+<div class="glass-card p-8 rounded-xl">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary">code</span>
+<h3 class="font-headline-md text-headline-md">Scripting</h3>
+</div>
+<ul class="space-y-3 font-label-code text-on-surface-variant">
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>Python</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>Bash Shell</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>Automation</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>Regex</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Experience Section -->
+<section class="px-gutter py-section-gap max-w-container-max mx-auto" id="experience">
+<div class="grid md:grid-cols-12 gap-12">
+<div class="md:col-span-4">
+<h2 class="font-headline-lg text-headline-lg text-primary sticky top-24">Experience</h2>
+</div>
+<div class="md:col-span-8 relative pl-8">
+<div class="absolute left-0 top-0 bottom-0 w-0.5 timeline-line"></div>
+<div class="relative mb-16">
+<div class="absolute -left-[37px] top-1.5 w-4 h-4 bg-secondary rounded-full shadow-[0_0_10px_#4cd7f6]"></div>
+<div class="flex flex-col gap-4">
+<div class="flex justify-between items-start flex-wrap gap-2">
+<div>
+<h3 class="font-headline-md text-headline-md">Network Engineering Intern</h3>
+<p class="text-secondary font-medium">Niletch Solutions</p>
+</div>
+<span class="px-3 py-1 bg-surface-container rounded-full text-xs font-label-code text-on-surface-variant">May 2025 - Present</span>
+</div>
+<ul class="list-none space-y-3 text-on-surface-variant font-body-md">
+<li class="flex gap-3"><span class="text-secondary">▹</span> Monitoring and managing LAN/WAN infrastructure components.</li>
+<li class="flex gap-3"><span class="text-secondary">▹</span> Triaging real-time alerts and coordinating response efforts.</li>
+<li class="flex gap-3"><span class="text-secondary">▹</span> Managing AWS VPC environments and assisting with hybrid connectivity.</li>
+</ul>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -left-[37px] top-1.5 w-4 h-4 bg-outline-variant rounded-full"></div>
+<div class="flex flex-col gap-4">
+<div class="flex justify-between items-start flex-wrap gap-2">
+<div>
+<h3 class="font-headline-md text-headline-md">Network Support Engineer</h3>
+<p class="text-secondary font-medium">TechNova Solutions</p>
+</div>
+<span class="px-3 py-1 bg-surface-container rounded-full text-xs font-label-code text-on-surface-variant">Aug 2022 - Jun 2023</span>
+</div>
+<ul class="list-none space-y-3 text-on-surface-variant font-body-md">
+<li class="flex gap-3"><span class="text-secondary">▹</span> Provided Layer 2/3 technical support for enterprise network clients.</li>
+<li class="flex gap-3"><span class="text-secondary">▹</span> Performed network packet analysis using Wireshark to resolve bottlenecks.</li>
+<li class="flex gap-3"><span class="text-secondary">▹</span> Configured and maintained Cisco routers and switches across multiple branches.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Projects Section -->
+<section class="bg-surface-container-low/30 py-section-gap px-gutter" id="projects">
+<div class="max-w-container-max mx-auto">
+<h2 class="font-headline-lg text-headline-lg mb-12 text-center">Featured Projects</h2>
+<div class="grid md:grid-cols-2 gap-12">
+<div class="glass-card rounded-2xl overflow-hidden group">
+<div class="h-48 bg-black/40 relative flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/10 to-secondary/10"></div>
+<span class="material-symbols-outlined text-8xl text-outline-variant/20">analytics</span>
+</div>
+<div class="p-8">
+<h3 class="font-headline-md text-headline-md mb-4 group-hover:text-secondary transition-colors">Network Traffic Monitoring &amp; Analysis</h3>
+<p class="text-on-surface-variant mb-6">Automated capture and analysis of enterprise network traffic patterns to identify anomalies.</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-surface-container rounded-full text-xs font-label-code text-on-surface">Wireshark</span>
+<span class="px-3 py-1 bg-surface-container rounded-full text-xs font-label-code text-on-surface">Python</span>
+<span class="px-3 py-1 bg-surface-container rounded-full text-xs font-label-code text-on-surface">SNMP</span>
+</div>
+</div>
+</div>
+<div class="glass-card rounded-2xl overflow-hidden group">
+<div class="h-48 bg-black/40 relative flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-secondary/10 to-primary/10"></div>
+<span class="material-symbols-outlined text-8xl text-outline-variant/20">cloud_done</span>
+</div>
+<div class="p-8">
+<h3 class="font-headline-md text-headline-md mb-4 group-hover:text-secondary transition-colors">AWS Cloud Network Setup</h3>
+<p class="text-on-surface-variant mb-6">Designed and deployed a highly available 3-tier VPC architecture with custom IAM security layers.</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-surface-container rounded-full text-xs font-label-code text-on-surface">AWS VPC</span>
+<span class="px-3 py-1 bg-surface-container rounded-full text-xs font-label-code text-on-surface">Terraform</span>
+<span class="px-3 py-1 bg-surface-container rounded-full text-xs font-label-code text-on-surface">IAM</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="px-gutter py-section-gap max-w-container-max mx-auto" id="contact">
+<div class="glass-card rounded-3xl p-8 md:p-16 relative overflow-hidden">
+<div class="absolute top-0 right-0 p-8 opacity-10">
+<span class="material-symbols-outlined text-9xl">contact_mail</span>
+</div>
+<div class="relative z-10 max-w-2xl">
+<h2 class="font-headline-lg text-headline-lg mb-4">Let's connect</h2>
+<p class="text-on-surface-variant mb-12">I'm always open to discussing new opportunities, network engineering challenges, or cloud infrastructure projects.</p>
+<div class="grid md:grid-cols-2 gap-8">
+<a class="flex items-center gap-4 p-4 rounded-xl bg-surface-variant/20 hover:bg-surface-variant/40 transition-colors" href="mailto:Snehithreddy1508@gmail.com">
+<span class="w-12 h-12 rounded-lg bg-primary/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">mail</span>
+</span>
+<div>
+<p class="text-xs text-on-surface-variant">Email</p>
+<p class="font-label-code">Snehithreddy1508@gmail.com</p>
+</div>
+</a>
+<a class="flex items-center gap-4 p-4 rounded-xl bg-surface-variant/20 hover:bg-surface-variant/40 transition-colors" href="https://linkedin.com/in/snehithreddybanala" target="_blank">
+<span class="w-12 h-12 rounded-lg bg-secondary/20 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">link</span>
+</span>
+<div>
+<p class="text-xs text-on-surface-variant">LinkedIn</p>
+<p class="font-label-code">snehithreddybanala</p>
+</div>
+</a>
+<div class="flex items-center gap-4 p-4 rounded-xl bg-surface-variant/20">
+<span class="w-12 h-12 rounded-lg bg-on-surface-variant/10 flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined">location_on</span>
+</span>
+<div>
+<p class="text-xs text-on-surface-variant">Location</p>
+<p class="font-label-code">Cumming, GA</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-stack-lg border-t border-outline-variant/5 bg-background">
+<div class="flex flex-col md:flex-row justify-between items-center px-gutter max-w-container-max mx-auto gap-stack-md">
+<div class="font-headline-md text-headline-md text-primary">Snehith Reddy Banala</div>
+<p class="font-body-md text-body-md text-on-surface-variant text-center md:text-left">© 2024 Snehith Reddy Banala. Built with precision.</p>
+<div class="flex gap-6">
+<a class="text-on-surface-variant hover:text-secondary-fixed transition-colors" href="#">GitHub</a>
+<a class="text-on-surface-variant hover:text-secondary-fixed transition-colors" href="#">LinkedIn</a>
+<a class="text-on-surface-variant hover:text-secondary-fixed transition-colors" href="#">Twitter</a>
+</div>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-xl md:hidden bg-surface-container/40 backdrop-blur-md border-t border-outline-variant/20 shadow-2xl flex justify-around items-center h-16 px-4 pb-safe">
+<a class="flex flex-col items-center justify-center text-secondary-container dark:text-secondary bg-surface-container-highest/50 rounded-full px-4 py-1 tap-highlight-transparent active:scale-95 transition-transform" href="#home">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-code text-[10px]">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant opacity-70 tap-highlight-transparent active:scale-95 transition-transform" href="#skills">
+<span class="material-symbols-outlined">code</span>
+<span class="font-label-code text-[10px]">Skills</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant opacity-70 tap-highlight-transparent active:scale-95 transition-transform" href="#experience">
+<span class="material-symbols-outlined">timeline</span>
+<span class="font-label-code text-[10px]">Exp</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant opacity-70 tap-highlight-transparent active:scale-95 transition-transform" href="#projects">
+<span class="material-symbols-outlined">folder_special</span>
+<span class="font-label-code text-[10px]">Projects</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant opacity-70 tap-highlight-transparent active:scale-95 transition-transform" href="#contact">
+<span class="material-symbols-outlined">mail</span>
+<span class="font-label-code text-[10px]">Mail</span>
+</a>
+</nav>
+<script>
+    // Smooth navigation interaction
+    const navLinks = document.querySelectorAll('nav a');
+    navLinks.forEach(link => {
+      link.addEventListener('click', (e) => {
+        // Simple active state visual switch for demo purposes
+        navLinks.forEach(l => {
+          l.classList.remove('text-secondary', 'border-b-2', 'border-secondary', 'bg-surface-container-highest/50');
+          l.classList.add('text-on-surface-variant');
+        });
+        link.classList.add('text-secondary', 'border-b-2', 'border-secondary');
+        link.classList.remove('text-on-surface-variant');
+      });
+    });
+
+    // Reveal animation on scroll
+    const reveal = () => {
+      const reveals = document.querySelectorAll(".glass-card");
+      reveals.forEach(r => {
+        const windowHeight = window.innerHeight;
+        const elementTop = r.getBoundingClientRect().top;
+        const elementVisible = 150;
+        if (elementTop < windowHeight - elementVisible) {
+          r.classList.add("opacity-100", "translate-y-0");
+          r.classList.remove("opacity-0", "translate-y-10");
+        }
+      });
+    };
+    window.addEventListener("scroll", reveal);
+  </script>
+</body></html>
